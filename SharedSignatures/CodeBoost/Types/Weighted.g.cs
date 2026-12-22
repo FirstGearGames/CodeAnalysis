@@ -6,6 +6,7 @@ using System;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+ /// <summary>Selects random items according to their weights.</summary>
  public static class Weighted
 	{
 	    /// <summary>

@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for strings.</summary>
  public static partial class StringExtensions
 	{
 	    /// <summary>

@@ -30,6 +30,7 @@ namespace CodeBoost.Types
 	    {
 	    }
 	
+	    /// <summary>Returns the rented array to its pool.</summary>
 	    public void Dispose()
 	    {
 	    }

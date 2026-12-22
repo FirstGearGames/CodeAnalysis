@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for enumerations.</summary>
  public static class EnumExtensions
 	{
 	    /// <summary>

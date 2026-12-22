@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Mathematics
 {
+ /// <summary>Selects how a numeric value is rounded.</summary>
  public enum RoundingType
 	{
 	    /// <summary>

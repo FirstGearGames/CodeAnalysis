@@ -3,12 +3,14 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Environment
 {
+ /// <summary>Reports application state and focus changes.</summary>
  public interface IApplicationState
 	{
 	    /// <summary>
 	    /// Called when the application focus state changes.
 	    /// </summary>
 	    public event FocusChangeEventHandler FocusChanged;
+	    /// <summary>Receives the application's new focus state.</summary>
 	    public delegate void FocusChangeEventHandler(bool isFocused);
 	    /// <summary>
 	    /// True if the application is quitting.

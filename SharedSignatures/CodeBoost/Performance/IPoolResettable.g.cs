@@ -8,7 +8,9 @@ namespace CodeBoost.Performance
 	/// </summary>
 	public interface IPoolResettable
 	{
+		/// <summary>Resets state when the instance returns to its pool.</summary>
 		public void OnReturn();
+		/// <summary>Prepares the instance for use after it leaves its pool.</summary>
 		public void OnRent();
 	}
 }

@@ -9,6 +9,7 @@ using System;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for input and output.</summary>
  public static class IOExtensions
 	{
 	    /// <summary>

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for <c>UInt64</c> values.</summary>
  public static class UInt64Extensions
 	{
 	    /// <summary>

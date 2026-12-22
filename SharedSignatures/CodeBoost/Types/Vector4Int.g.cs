@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Represents a vector with 4 integer coordinates.</summary>
  [Serializable]
 	public struct Vector4Int
 	{

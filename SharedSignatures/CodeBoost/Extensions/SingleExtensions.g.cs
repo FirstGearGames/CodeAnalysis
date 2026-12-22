@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for <c>Single</c> values.</summary>
  public static class SingleExtensions
 	{
 	    /// <summary>

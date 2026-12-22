@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Defines bounds for two-dimensional vectors.</summary>
  [Serializable]
 	public struct Vector2Range
 	{

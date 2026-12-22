@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for <c>Int32</c> values.</summary>
  public static class Int32Extensions
 	{
 	    /// <summary>

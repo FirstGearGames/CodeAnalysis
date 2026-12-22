@@ -4,9 +4,11 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Stores the minimum and maximum floating-point values of a range.</summary>
  [Serializable]
 	public struct FloatRange
 	{
+	    /// <summary>Sets the lower and upper bounds of the range.</summary>
 	    public FloatRange(float minimum, float maximum)
 	    {
 	    }

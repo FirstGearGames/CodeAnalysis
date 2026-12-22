@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Performance
 {
+ /// <summary>Maintains a separate stack for each thread.</summary>
  public class ThreadLocalStackWrapper<T0>
 	{
 	    /// <summary>

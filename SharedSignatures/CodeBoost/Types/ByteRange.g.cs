@@ -4,9 +4,11 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Stores the minimum and maximum byte values of a range.</summary>
  [Serializable]
 	public struct ByteRange
 	{
+	    /// <summary>Sets the lower and upper bounds of the range.</summary>
 	    public ByteRange(byte minimum, byte maximum)
 	    {
 	    }

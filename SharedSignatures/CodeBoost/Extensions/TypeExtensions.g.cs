@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for runtime type information.</summary>
  public static partial class TypeExtensions
 	{
 	    /// <summary>

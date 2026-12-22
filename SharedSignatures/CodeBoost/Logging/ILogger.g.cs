@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Logging
 {
+ /// <summary>Receives log messages from the logging service.</summary>
  public interface ILogger
 	{
 	    /// <summary>

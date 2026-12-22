@@ -4,6 +4,7 @@ using CodeBoost.Types;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for lists.</summary>
  public static class ListExtensions
 	{
 	    /// <summary>

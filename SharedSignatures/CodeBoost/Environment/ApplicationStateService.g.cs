@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Environment
 {
+ /// <summary>Provides access to the application's current state.</summary>
  public static class ApplicationStateService
 	{
 	    /// <summary>

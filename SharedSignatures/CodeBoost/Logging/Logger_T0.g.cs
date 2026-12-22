@@ -12,14 +12,17 @@ namespace CodeBoost.Logging
 	/// </summary>
 	public static class Logger<T0>
 	{
+	    /// <summary>Logs an informational message with its calling context.</summary>
 	    public static void LogInformation(string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs a warning with its calling context.</summary>
 	    public static void LogWarning(string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs an error with its calling context.</summary>
 	    public static void LogError(string message, [CallerMemberName] string methodName = "")
 	    {
 	    }

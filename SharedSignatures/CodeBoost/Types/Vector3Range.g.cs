@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Defines bounds for three-dimensional vectors.</summary>
  [Serializable]
 	public struct Vector3Range
 	{

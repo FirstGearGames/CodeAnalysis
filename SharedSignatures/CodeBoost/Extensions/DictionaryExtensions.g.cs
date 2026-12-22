@@ -4,6 +4,7 @@ using System;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for dictionaries.</summary>
  public static class DictionaryExtensions
 	{
 	    /// <summary>

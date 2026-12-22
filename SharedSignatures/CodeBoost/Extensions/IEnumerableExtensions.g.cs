@@ -5,6 +5,7 @@ using CodeBoost.Performance;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for enumerable sequences.</summary>
  public static class IEnumerableExtensions
 	{
 	    /// <summary>

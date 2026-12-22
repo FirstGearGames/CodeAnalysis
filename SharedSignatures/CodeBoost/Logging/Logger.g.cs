@@ -18,26 +18,32 @@ namespace CodeBoost.Logging
 	    /// <returns>True to disable always including stacktrace in development environments.</returns>
 	    /// <remarks>Even with unconditional inclusions disabled stacktrace will still be included for higher level log calls.</remarks>
 	    public static bool DisableUnconditionalDevelopmentStacktrace() => default;
+	    /// <summary>Logs an informational message with its calling context.</summary>
 	    public static void LogInformation(string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs a warning with its calling context.</summary>
 	    public static void LogWarning(string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs an error with its calling context.</summary>
 	    public static void LogError(string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs an informational message with its calling context.</summary>
 	    public static void LogInformation(Type type, string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs a warning with its calling context.</summary>
 	    public static void LogWarning(Type type, string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
 	
+	    /// <summary>Logs an error with its calling context.</summary>
 	    public static void LogError(Type type, string message, [CallerMemberName] string methodName = "")
 	    {
 	    }
@@ -46,6 +52,7 @@ namespace CodeBoost.Logging
 	    /// Returns the prefix to use for a method under an invoking type.
 	    /// </summary>
 	    /// <param name="outerType">Type which contains the method logging the message.</param>
+	    /// <param name="innerType">Nested type to include in the log message prefix.</param>
 	    /// <param name="methodName">Name of the method logging the message.</param>
 	    /// <returns></returns>
 	    public static string GetLogMessagePrefix(Type outerType, Type innerType, string methodName) => default;

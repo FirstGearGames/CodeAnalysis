@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Extensions
 {
+ /// <summary>Provides helper methods for <c>UInt32</c> values.</summary>
  public static class UInt32Extensions
 	{
 	    /// <summary>

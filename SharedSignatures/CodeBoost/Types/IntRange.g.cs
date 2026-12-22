@@ -4,9 +4,11 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Stores the minimum and maximum integer values of a range.</summary>
  [Serializable]
 	public struct IntRange
 	{
+	    /// <summary>Sets the lower and upper bounds of the range.</summary>
 	    public IntRange(int minimum, int maximum)
 	    {
 	    }

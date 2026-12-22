@@ -132,6 +132,7 @@ namespace CodeBoost.Types
 	    {
 	    }
 	
+	    /// <summary>Prepares the instance for use after it leaves its pool.</summary>
 	    public void OnRent()
 	    {
 	    }

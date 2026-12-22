@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using System.Threading.Tasks;
 namespace CodeBoost.Types
 {
+	/// <summary>Represents a color using red, green, blue and alpha channels.</summary>
  [Serializable]
 	[StructLayout(LayoutKind.Sequential, Pack = 1)]
 	public struct ColorUnified
@@ -42,14 +43,17 @@ namespace CodeBoost.Types
 	    /// A value for the color as a single, 0-1f.
 	    /// </summary>
 	    public float Af;
+	    /// <summary>Sets the four channels from byte values.</summary>
 	    public ColorUnified(byte r, byte g, byte b, byte a)
 	    {
 	    }
 	
+	    /// <summary>Copies the channels of the supplied color.</summary>
 	    public ColorUnified(Color color)
 	    {
 	    }
 	
+	    /// <summary>Sets the channels from floating-point values with optional alpha.</summary>
 	    public ColorUnified(float r, float g, float b, float a = 1f)
 	    {
 	    }
