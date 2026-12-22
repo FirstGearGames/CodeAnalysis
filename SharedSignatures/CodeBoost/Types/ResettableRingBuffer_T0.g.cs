@@ -61,7 +61,6 @@ namespace CodeBoost.Types
 	    /// <summary>
 	    /// Initializes with default capacity.
 	    /// </summary>
-	    /// <param name = "log"> True to log automatic initialization. </param>
 	    public void Initialize()
 	    {
 	    }

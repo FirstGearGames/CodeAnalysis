@@ -17,7 +17,7 @@ public static class ExpressSyntaxExtensions
     public static ITypeSymbol? GetTypeIdentifier(this TypeOfExpressionSyntax syntax, SemanticModel semanticModel) => semanticModel?.GetSymbolInfo(syntax.Type).Symbol as ITypeSymbol;
 
     /// <summary>
-    /// Returns the <see cref="ITypeSymbol"/> for an expression syntax using <see cref="SemanticModel.GetTypeInfo(SyntaxNode, System.Threading.CancellationToken)"/>.
+    /// Returns the <see cref="ITypeSymbol"/> for an expression syntax using <see cref="ModelExtensions.GetTypeInfo(SemanticModel, SyntaxNode, System.Threading.CancellationToken)"/>.
     /// </summary>
     /// <param name="syntax">Expression syntax to resolve.</param>
     /// <param name="semanticModel">Semantic model used to resolve types.</param>

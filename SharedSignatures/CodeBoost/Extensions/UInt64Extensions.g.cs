@@ -9,7 +9,7 @@ namespace CodeBoost.Extensions
 	    /// Returns how many packed bytes a number of bits require.
 	    /// </summary>
 	    /// <returns>Bytes required to pack bitCount.</returns>
-	    /// <remarks>When a 0 <see cref="bitCount"/> is provided the returned value will also be 0.</remarks>
+	    /// <remarks>Returns zero when <paramref name="bitCount"/> is zero.</remarks>
 	    public static uint ToPackedByteCount(this ulong bitCount) => default;
 	    /// <summary>
 	    /// Converts a UInt64 to an Int64 using ZigZag encoding.
